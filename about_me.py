@@ -4,7 +4,7 @@ print("=" * 40)  # Prints a line of 40 equal signs
 print("About Me")
 print("=" * 40)
 
-# Personal details stored as variables
+# My personal details stored as variables
 first_name = "Lena"
 last_name = "Hersloff"
 age = 27
@@ -15,7 +15,7 @@ fun_fact = "I can play the guitar and flute! I played more from elementary to hi
 favorite_language = "Python"  #Because we're learning it right now and I heard its a great language for beginners!
 
 
-# Display the introduction
+# Display the introduction about myself!
 print("Name:", first_name, last_name)
 print("Age:", age)
 print("City:", city)
@@ -24,5 +24,6 @@ print("Reason for Learning:", reason_for_learning)
 print("Fun Fact:", fun_fact)
 print("Favorite Language:", favorite_language)
 
+# f-string examples with my info
 print(f"{first_name} {last_name} is {age} years old and lives in {city}.")
 print(f"They are currently learning {favorite_language}.") 
