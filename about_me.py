@@ -24,6 +24,5 @@ print("Reason for Learning:", reason_for_learning)
 print("Fun Fact:", fun_fact)
 print("Favorite Language:", favorite_language)
 
-# f-strings let you embed variables directly in text
 print(f"{first_name} {last_name} is {age} years old and lives in {city}.")
 print(f"They are currently learning {favorite_language}.") 
